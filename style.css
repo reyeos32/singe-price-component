@@ -1,0 +1,308 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Karla", sans-serif;
+    background-color: hsl(204, 43%, 93%);
+}
+
+
+
+
+
+
+
+
+
+
+
+section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.container {
+    display: flex;
+    flex-direction: column;
+    box-shadow: 1px 1px 28px -15px black;
+    width: 55%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.join {
+    width: 100%;
+    background-color: white;
+    padding: 40px;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+}
+
+.join h2 {
+    color: hsl(179, 62%, 43%);
+    font-weight: 700;
+    font-size: 1.6rem;
+}
+
+.thirty-day {
+    color: hsl(71, 68%, 49%);
+    font-size: 1.2rem;
+    margin: 20px 0 15px 0;
+    font-weight: 500;
+}
+
+.gain, .perfect {
+    color: hsl(218, 22%, 67%);
+    margin: 6px 0;
+    font-size: 1.04rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.bottom-part {
+    display: flex;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.price-part {
+    background-color: hsl(179, 62%, 43%);
+    width: 100%;
+    padding: 40px 45px;
+}
+
+.price-part h2 {
+    color: hsl(204, 43%, 93%);
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.price {
+    margin: 20px 0 15px 0;
+    display: flex;
+    align-items: center;
+}
+
+.twenty-nine {
+    color: white;
+    font-size: 2.4rem;
+    margin-right: 15px;
+}
+
+.per-month {
+    color: hsla(0, 0%, 100%, 0.475);
+    font-size: 17px;
+    font-weight: 300;
+}
+
+.price-part p {
+    color: hsl(204, 43%, 93%);
+    font-size: 1.05rem;
+}
+
+.price-part button {
+    margin-top: 25px;
+    width: 100%;
+    padding: 17px 0;
+    background-color: hsl(71, 73%, 54%);
+    border: none;
+    font-size: 1.1rem;
+    color: white;
+    border-radius: 5px;
+    box-shadow: 0px 18px 38px -21px black;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.why-us-part {
+    background-color: hsla(179, 62%, 43%, 0.831);
+    width: 100%;
+    padding: 40px 45px;
+}
+
+.why-us-part h2 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+    font-weight: 400;
+}
+
+.why-us-part p {
+    color: hsla(203, 44%, 93%, 0.797);
+    font-weight: 400;
+    line-height: 20px;
+    font-size: .9rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 715px) {
+    section {
+        padding: 25px 0;
+    }
+
+    .container {
+        width: 87%
+    }
+
+    .join {
+        padding: 25px;
+        border-top-right-radius: 5px;
+        border-top-left-radius: 5px;
+    }
+
+    .join h2 {
+        font-size: 1.3rem;
+    }
+
+    .thirty-day {
+        font-size: 1rem;
+        margin: 20px 0;
+    }
+
+    .gain, .perfect {
+        font-size: 0.9rem;
+        margin: 10px 0;
+    }
+
+    .bottom-part {
+        flex-direction: column;
+    }
+
+    .price-part {
+        padding: 25px;
+    }
+
+    .why-us-part {
+        padding: 25px;
+    }
+
+}
+   
+    
+
+
+
